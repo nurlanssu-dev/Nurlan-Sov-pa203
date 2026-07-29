@@ -1,0 +1,14 @@
+C:\Users\Nurlan\source\repos\YeniTekrar\YeniTekrarLab\bin\Debug\net10.0\YeniTekrarLab.exe
+C:\Users\Nurlan\source\repos\YeniTekrar\YeniTekrarLab\bin\Debug\net10.0\YeniTekrarLab.deps.json
+C:\Users\Nurlan\source\repos\YeniTekrar\YeniTekrarLab\bin\Debug\net10.0\YeniTekrarLab.runtimeconfig.json
+C:\Users\Nurlan\source\repos\YeniTekrar\YeniTekrarLab\bin\Debug\net10.0\YeniTekrarLab.dll
+C:\Users\Nurlan\source\repos\YeniTekrar\YeniTekrarLab\bin\Debug\net10.0\YeniTekrarLab.pdb
+C:\Users\Nurlan\source\repos\YeniTekrar\YeniTekrarLab\obj\Debug\net10.0\YeniTekrarLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nurlan\source\repos\YeniTekrar\YeniTekrarLab\obj\Debug\net10.0\YeniTekrarLab.AssemblyInfoInputs.cache
+C:\Users\Nurlan\source\repos\YeniTekrar\YeniTekrarLab\obj\Debug\net10.0\YeniTekrarLab.AssemblyInfo.cs
+C:\Users\Nurlan\source\repos\YeniTekrar\YeniTekrarLab\obj\Debug\net10.0\YeniTekrarLab.csproj.CoreCompileInputs.cache
+C:\Users\Nurlan\source\repos\YeniTekrar\YeniTekrarLab\obj\Debug\net10.0\YeniTekrarLab.dll
+C:\Users\Nurlan\source\repos\YeniTekrar\YeniTekrarLab\obj\Debug\net10.0\refint\YeniTekrarLab.dll
+C:\Users\Nurlan\source\repos\YeniTekrar\YeniTekrarLab\obj\Debug\net10.0\YeniTekrarLab.pdb
+C:\Users\Nurlan\source\repos\YeniTekrar\YeniTekrarLab\obj\Debug\net10.0\YeniTekrarLab.genruntimeconfig.cache
+C:\Users\Nurlan\source\repos\YeniTekrar\YeniTekrarLab\obj\Debug\net10.0\ref\YeniTekrarLab.dll
