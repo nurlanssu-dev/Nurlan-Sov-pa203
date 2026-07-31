@@ -12,3 +12,4 @@ C:\Users\Nurlan\source\repos\YeniTekrar\YeniTekrarLab\obj\Debug\net10.0\refint\Y
 C:\Users\Nurlan\source\repos\YeniTekrar\YeniTekrarLab\obj\Debug\net10.0\YeniTekrarLab.pdb
 C:\Users\Nurlan\source\repos\YeniTekrar\YeniTekrarLab\obj\Debug\net10.0\YeniTekrarLab.genruntimeconfig.cache
 C:\Users\Nurlan\source\repos\YeniTekrar\YeniTekrarLab\obj\Debug\net10.0\ref\YeniTekrarLab.dll
+C:\Users\Nurlan\source\repos\YeniTekrar\YeniTekrarLab\obj\Debug\net10.0\YeniTekrarLab.sourcelink.json

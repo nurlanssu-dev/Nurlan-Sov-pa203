@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("YeniTekrarLab")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+23a99ee4a20fb22e3051dcbae6e3aeaf26737b8d")]
 [assembly: System.Reflection.AssemblyProductAttribute("YeniTekrarLab")]
 [assembly: System.Reflection.AssemblyTitleAttribute("YeniTekrarLab")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
